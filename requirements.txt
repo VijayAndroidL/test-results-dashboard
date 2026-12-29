@@ -1,0 +1,5 @@
+# Used by Streamlit Community Cloud and for local runs.
+streamlit>=1.40,<2
+pandas>=2.2,<4
+openpyxl>=3.1,<4
+altair>=5.4,<7

@@ -1,0 +1,14 @@
+[browser]
+# Do not send usage statistics to Streamlit.
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 50
+
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#f9f9f9"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#191919"
+font = "sans serif"
