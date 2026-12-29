@@ -29,17 +29,24 @@ The filters above the charts (dates, target, feature, image) apply to every page
 
 ## Run it on your computer
 
-You need Python 3.12 or newer.
+You need Python 3.12 or newer. On Windows, double-click **`run.bat`**. The first start sets
+everything up, which takes a few minutes; later starts take seconds. The dashboard opens at
+<http://localhost:8501> and only this computer can reach it. Close the window to stop it.
+
+From a terminal instead (Windows PowerShell):
 
 ```powershell
 python -m venv .venv
-.venv\Scripts\Activate.ps1          # Linux or macOS: source .venv/bin/activate
-pip install -r requirements.txt
-streamlit run app.py
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m streamlit run app.py --server.address localhost
 ```
 
-The dashboard opens at <http://localhost:8501>. Upload a workbook in the sidebar. The file
-stays in that browser session and is not saved.
+On Linux or macOS, use `.venv/bin/python` in place of `.venv\Scripts\python`.
+
+If the page says it failed to load, the dashboard is not running: start it again and keep its
+window open.
+
+Upload a workbook in the sidebar. The file stays in that browser session and is not saved.
 
 ## Excel format
 
@@ -110,6 +117,7 @@ python scripts/make_sample.py   # rebuild data/sample_infotainment.xlsx
 
 | Path | Contents |
 | --- | --- |
+| `run.bat` | Double-click start for Windows |
 | `app.py` | Entry point: data source, filters, navigation |
 | `app_pages/` | One file per page |
 | `dashboard/data.py` | Reads and checks the workbook |
