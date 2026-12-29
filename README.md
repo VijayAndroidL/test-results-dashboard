@@ -129,3 +129,7 @@ python scripts/make_sample.py   # rebuild data/sample_infotainment.xlsx
 
 Colours come from a palette checked for colour-blind readers. A target or status keeps its
 colour when filters change, and every colour also has a text label.
+
+## License
+
+[BSD 2-Clause ("Simplified")](LICENSE)
