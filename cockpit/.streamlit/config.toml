@@ -1,0 +1,13 @@
+# Local only: no usage statistics, listen on this computer only.
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "localhost"
+port = 8501
+headless = false
+
+[client]
+toolbarMode = "minimal"
+
+# No [theme] section: the app follows the user's light or dark setting.

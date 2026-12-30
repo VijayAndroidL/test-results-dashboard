@@ -1,0 +1,70 @@
+# CQuence Loop Test Cockpit configuration. Edit here or on the Data & Settings page.
+app:
+  title: CQuence Loop Test Cockpit
+  database_path: data/cockpit.db
+  default_user: tester
+
+sprints:
+  length_days: 14          # a normal sprint
+  release_length_days: 21  # the last sprint of a release
+  team_capacity_h: 120     # automation hours the team can spend in a normal sprint
+
+lists:
+  clusters: [Android, QNX, Linux, All]
+  frameworks: [API, QA, None]
+  automation_status: [Automated, Partly automated, Not automated]
+  priorities: [High, Medium, Low]
+  vsm_modes: [Manual, Partly automated, Automated]
+  ai_types: [None, Assist, Agent]
+  efforts: [S, M, L]
+  gates: [Phase 1 Consolidate, Phase 2 Standardize, Phase 3 AI agents]
+  improvement_status: [Idea, Approved, In progress, Done, Rejected]
+  open_point_categories: [Process, Tooling, Environment, Access, Decision, Risk]
+  open_point_status: [Open, In progress, Blocked, Closed]
+
+# Used by the "automate next" score: priority weight x manual hours saved per sprint.
+priority_weights:
+  High: 3
+  Medium: 2
+  Low: 1
+
+gate_criteria:
+  Phase 1 Consolidate:
+    - All test artifacts are listed in one inventory
+    - Every feature has an owner and an automation status
+    - The current-state value stream map is agreed by the team
+    - KPI baselines are measured
+  Phase 2 Standardize:
+    - One test case template is used in both frameworks
+    - Test results flow to one report automatically
+    - Manual steps have a written procedure
+    - The future-state value stream map is agreed
+  Phase 3 AI agents:
+    - An AI model is approved for use by the company
+    - Guardrails and human review are defined for each AI step
+    - Data needed by each AI use case is available and cleared
+    - Savings are measured against the baseline
+
+colours:
+  process: "#0aac23"
+  wait: "#f18a59"
+  pain: "#dc3c3d"
+  ai: "#6a4ce2"
+  ai_highlight: "#f2a600"
+  neutral: "#8a8a8a"
+  primary: "#257de0"
+  status:
+    Automated: "#0aac23"
+    Partly automated: "#f2a600"
+    Not automated: "#dc3c3d"
+    Open: "#257de0"
+    In progress: "#f2a600"
+    Blocked: "#dc3c3d"
+    Closed: "#8a8a8a"
+    Idea: "#8a8a8a"
+    Approved: "#257de0"
+    Done: "#0aac23"
+    Rejected: "#5a5a5a"
+    High: "#dc3c3d"
+    Medium: "#f2a600"
+    Low: "#8a8a8a"
